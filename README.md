@@ -22,11 +22,10 @@ PostgreSQL on Google Cloud.
 
 | Project | Role | |
 | --- | --- | --- |
-| [flag-icons](https://github.com/lipis/flag-icons) | Creator, 2010 to now | All country flags in SVG, with CSS for easy integration. Over 12k stars, on npm, Composer and jsDelivr. [Demo](https://flagicons.lipis.dev) |
-| [Excalidraw](https://github.com/excalidraw/excalidraw) | Core team, 2020 to 2022 | Virtual whiteboard for hand-drawn diagrams. Built the backend for shareable links, the translation pipeline, and much of the tooling around it. |
-| [Prettier](https://github.com/prettier/prettier) | Core team, 2017 to 2022 | The opinionated code formatter. Early adopter and maintainer, community and the project's Twitter account. |
-| [bootstrap-social](https://github.com/lipis/bootstrap-social) | Creator | Pixel and color perfect social sign-in buttons for Bootstrap. |
-| [gae-init](https://github.com/gae-init/gae-init) | Creator | A template to go from zero to a full Google App Engine app in under an hour. |
+| [flag-icons](https://github.com/lipis/flag-icons) | Creator, since 2013 | All country flags in SVG, with CSS for easy integration. Over 12k stars, on npm, Composer and jsDelivr. [Demo](https://flagicons.lipis.dev) |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) | Contributor, 2020 to 2021 | Virtual whiteboard for hand-drawn diagrams. Built the backend for shareable links, the translation pipeline, and much of the tooling around it. |
+| [Prettier](https://github.com/prettier/prettier) | Contributor, 2017 to 2022 | The opinionated code formatter. Early adopter and maintainer, community and the project's Twitter account. |
+| [gae-init](https://github.com/gae-init/gae-init) | Creator, 2012 to 2022 | A template to go from zero to a full Google App Engine app in under an hour. |
 
 ## Previously
 
